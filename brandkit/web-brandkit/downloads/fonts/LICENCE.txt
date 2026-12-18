@@ -1,0 +1,7 @@
+Aileron, by Sora Sagano (dot-colon.com), is released into the public domain under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+It is the typeface used for all text in the Lunare print files and on the brand kit page.
+
+Not included: Neue Haas Grotesk (licensed through Adobe Fonts) and Novantique Serif Display
+(the face the name is drawn from). Both are licensed fonts and cannot be shared. For the name,
+always use the logo files; typing it will not match.

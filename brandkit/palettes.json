@@ -1,0 +1,58 @@
+{
+  "reviews": [
+    {
+      "stage": "palette",
+      "name": "Cobalt Selvedge",
+      "premise": "A narrow flash of cobalt at a jacket vent brings the blue suit from the board into an otherwise neutral wardrobe.",
+      "keywords": ["tailored", "graphic", "contrasting"],
+      "palette": [
+        {"hex": "#26221F", "name": "Ink", "role": "Primary text and labels"},
+        {"hex": "#F3EEE5", "name": "Chalk", "role": "Paper and backgrounds"},
+        {"hex": "#ABA095", "name": "Worsted", "role": "Neutral fields and tissue"},
+        {"hex": "#243FC3", "name": "Cobalt", "role": "Edges and lining"}
+      ],
+      "logo_ideas": [
+        "A lapel silhouette cut with one deep notch.",
+        "An upright L with a single turned-back corner."
+      ],
+      "background_color": "#F3EEE5",
+      "text_color": "#26221F"
+    },
+    {
+      "stage": "palette",
+      "name": "Tobacco Twill",
+      "premise": "The chocolate wool, leather belts and ivory shirts on the board suggest warm layers, with a shell-pink lining visible at the fold.",
+      "keywords": ["tonal", "layered", "warm"],
+      "palette": [
+        {"hex": "#392822", "name": "Umber", "role": "Primary text and labels"},
+        {"hex": "#F5EBDD", "name": "Ecru", "role": "Paper and backgrounds"},
+        {"hex": "#AE8967", "name": "Camel", "role": "Outer wraps and boxes"},
+        {"hex": "#D7BCB2", "name": "Shell", "role": "Lining and tissue"}
+      ],
+      "logo_ideas": [
+        "Two tapered bands crossed like a belt keeper.",
+        "A folded cuff drawn with one open contour."
+      ],
+      "background_color": "#F5EBDD",
+      "text_color": "#392822"
+    },
+    {
+      "stage": "palette",
+      "name": "Carbon Paper",
+      "premise": "The chrome chair and cool grey backdrop in the blue-suit portrait translate into crisp layers of white, pewter and blue-black.",
+      "keywords": ["architectural", "cool", "layered"],
+      "palette": [
+        {"hex": "#23272A", "name": "Carbon", "role": "Primary text and labels"},
+        {"hex": "#F7F7F2", "name": "Porcelain", "role": "Paper and backgrounds"},
+        {"hex": "#ACB3B8", "name": "Pewter", "role": "Frames and tissue"},
+        {"hex": "#24364D", "name": "Midnight", "role": "Boxes and woven labels"}
+      ],
+      "logo_ideas": [
+        "Two offset right angles with one shared edge.",
+        "A box pleat reduced to three vertical strokes."
+      ],
+      "background_color": "#F7F7F2",
+      "text_color": "#23272A"
+    }
+  ]
+}

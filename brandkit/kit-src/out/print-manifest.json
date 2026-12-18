@@ -1,0 +1,1220 @@
+[
+ {
+  "name": "tag-front",
+  "cw": "white",
+  "label": "Swing tag, front",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-front-white.pdf",
+  "img": [
+   "assets/print/tag-front-white.jpg"
+  ]
+ },
+ {
+  "name": "tag-front",
+  "cw": "black",
+  "label": "Swing tag, front",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-front-black.pdf",
+  "img": [
+   "assets/print/tag-front-black.jpg"
+  ]
+ },
+ {
+  "name": "tag-front",
+  "cw": "cream",
+  "label": "Swing tag, front",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-front-cream.pdf",
+  "img": [
+   "assets/print/tag-front-cream.jpg"
+  ]
+ },
+ {
+  "name": "tag-front",
+  "cw": "olive",
+  "label": "Swing tag, front",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-front-olive.pdf",
+  "img": [
+   "assets/print/tag-front-olive.jpg"
+  ]
+ },
+ {
+  "name": "tag-front",
+  "cw": "wine",
+  "label": "Swing tag, front",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-front-wine.pdf",
+  "img": [
+   "assets/print/tag-front-wine.jpg"
+  ]
+ },
+ {
+  "name": "tag-front",
+  "cw": "burgundy",
+  "label": "Swing tag, front",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-front-burgundy.pdf",
+  "img": [
+   "assets/print/tag-front-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "tag-back",
+  "cw": "white",
+  "label": "Swing tag, back",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-back-white.pdf",
+  "img": [
+   "assets/print/tag-back-white.jpg"
+  ]
+ },
+ {
+  "name": "tag-back",
+  "cw": "black",
+  "label": "Swing tag, back",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-back-black.pdf",
+  "img": [
+   "assets/print/tag-back-black.jpg"
+  ]
+ },
+ {
+  "name": "tag-back",
+  "cw": "cream",
+  "label": "Swing tag, back",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-back-cream.pdf",
+  "img": [
+   "assets/print/tag-back-cream.jpg"
+  ]
+ },
+ {
+  "name": "tag-back",
+  "cw": "olive",
+  "label": "Swing tag, back",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-back-olive.pdf",
+  "img": [
+   "assets/print/tag-back-olive.jpg"
+  ]
+ },
+ {
+  "name": "tag-back",
+  "cw": "wine",
+  "label": "Swing tag, back",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-back-wine.pdf",
+  "img": [
+   "assets/print/tag-back-wine.jpg"
+  ]
+ },
+ {
+  "name": "tag-back",
+  "cw": "burgundy",
+  "label": "Swing tag, back",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-back-burgundy.pdf",
+  "img": [
+   "assets/print/tag-back-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "tag-pattern",
+  "cw": "white",
+  "label": "Swing tag, magnolia",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-pattern-white.pdf",
+  "img": [
+   "assets/print/tag-pattern-white.jpg"
+  ]
+ },
+ {
+  "name": "tag-pattern",
+  "cw": "black",
+  "label": "Swing tag, magnolia",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-pattern-black.pdf",
+  "img": [
+   "assets/print/tag-pattern-black.jpg"
+  ]
+ },
+ {
+  "name": "tag-pattern",
+  "cw": "cream",
+  "label": "Swing tag, magnolia",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-pattern-cream.pdf",
+  "img": [
+   "assets/print/tag-pattern-cream.jpg"
+  ]
+ },
+ {
+  "name": "tag-pattern",
+  "cw": "olive",
+  "label": "Swing tag, magnolia",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-pattern-olive.pdf",
+  "img": [
+   "assets/print/tag-pattern-olive.jpg"
+  ]
+ },
+ {
+  "name": "tag-pattern",
+  "cw": "wine",
+  "label": "Swing tag, magnolia",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-pattern-wine.pdf",
+  "img": [
+   "assets/print/tag-pattern-wine.jpg"
+  ]
+ },
+ {
+  "name": "tag-pattern",
+  "cw": "burgundy",
+  "label": "Swing tag, magnolia",
+  "note": "55 \u00d7 100 mm",
+  "pw": 34,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tag-pattern-burgundy.pdf",
+  "img": [
+   "assets/print/tag-pattern-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "bag-front",
+  "cw": "white",
+  "label": "Shopping bag, front and back",
+  "note": "250 \u00d7 330 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-bag-front-white.pdf",
+  "img": [
+   "assets/print/bag-front-white.jpg"
+  ]
+ },
+ {
+  "name": "bag-front",
+  "cw": "black",
+  "label": "Shopping bag, front and back",
+  "note": "250 \u00d7 330 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-bag-front-black.pdf",
+  "img": [
+   "assets/print/bag-front-black.jpg"
+  ]
+ },
+ {
+  "name": "bag-front",
+  "cw": "cream",
+  "label": "Shopping bag, front and back",
+  "note": "250 \u00d7 330 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-bag-front-cream.pdf",
+  "img": [
+   "assets/print/bag-front-cream.jpg"
+  ]
+ },
+ {
+  "name": "bag-front",
+  "cw": "olive",
+  "label": "Shopping bag, front and back",
+  "note": "250 \u00d7 330 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-bag-front-olive.pdf",
+  "img": [
+   "assets/print/bag-front-olive.jpg"
+  ]
+ },
+ {
+  "name": "bag-front",
+  "cw": "wine",
+  "label": "Shopping bag, front and back",
+  "note": "250 \u00d7 330 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-bag-front-wine.pdf",
+  "img": [
+   "assets/print/bag-front-wine.jpg"
+  ]
+ },
+ {
+  "name": "bag-front",
+  "cw": "burgundy",
+  "label": "Shopping bag, front and back",
+  "note": "250 \u00d7 330 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-bag-front-burgundy.pdf",
+  "img": [
+   "assets/print/bag-front-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "box-lid",
+  "cw": "white",
+  "label": "Box lid",
+  "note": "330 \u00d7 250 mm",
+  "pw": 78,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-box-lid-white.pdf",
+  "img": [
+   "assets/print/box-lid-white.jpg"
+  ]
+ },
+ {
+  "name": "box-lid",
+  "cw": "black",
+  "label": "Box lid",
+  "note": "330 \u00d7 250 mm",
+  "pw": 78,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-box-lid-black.pdf",
+  "img": [
+   "assets/print/box-lid-black.jpg"
+  ]
+ },
+ {
+  "name": "box-lid",
+  "cw": "cream",
+  "label": "Box lid",
+  "note": "330 \u00d7 250 mm",
+  "pw": 78,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-box-lid-cream.pdf",
+  "img": [
+   "assets/print/box-lid-cream.jpg"
+  ]
+ },
+ {
+  "name": "box-lid",
+  "cw": "olive",
+  "label": "Box lid",
+  "note": "330 \u00d7 250 mm",
+  "pw": 78,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-box-lid-olive.pdf",
+  "img": [
+   "assets/print/box-lid-olive.jpg"
+  ]
+ },
+ {
+  "name": "box-lid",
+  "cw": "wine",
+  "label": "Box lid",
+  "note": "330 \u00d7 250 mm",
+  "pw": 78,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-box-lid-wine.pdf",
+  "img": [
+   "assets/print/box-lid-wine.jpg"
+  ]
+ },
+ {
+  "name": "box-lid",
+  "cw": "burgundy",
+  "label": "Box lid",
+  "note": "330 \u00d7 250 mm",
+  "pw": 78,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-box-lid-burgundy.pdf",
+  "img": [
+   "assets/print/box-lid-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "tissue",
+  "cw": "white",
+  "label": "Tissue sheet",
+  "note": "500 \u00d7 700 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tissue-white.pdf",
+  "img": [
+   "assets/print/tissue-white.jpg"
+  ]
+ },
+ {
+  "name": "tissue",
+  "cw": "black",
+  "label": "Tissue sheet",
+  "note": "500 \u00d7 700 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tissue-black.pdf",
+  "img": [
+   "assets/print/tissue-black.jpg"
+  ]
+ },
+ {
+  "name": "tissue",
+  "cw": "cream",
+  "label": "Tissue sheet",
+  "note": "500 \u00d7 700 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tissue-cream.pdf",
+  "img": [
+   "assets/print/tissue-cream.jpg"
+  ]
+ },
+ {
+  "name": "tissue",
+  "cw": "olive",
+  "label": "Tissue sheet",
+  "note": "500 \u00d7 700 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tissue-olive.pdf",
+  "img": [
+   "assets/print/tissue-olive.jpg"
+  ]
+ },
+ {
+  "name": "tissue",
+  "cw": "wine",
+  "label": "Tissue sheet",
+  "note": "500 \u00d7 700 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tissue-wine.pdf",
+  "img": [
+   "assets/print/tissue-wine.jpg"
+  ]
+ },
+ {
+  "name": "tissue",
+  "cw": "burgundy",
+  "label": "Tissue sheet",
+  "note": "500 \u00d7 700 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-tissue-burgundy.pdf",
+  "img": [
+   "assets/print/tissue-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "pattern-tile",
+  "cw": "white",
+  "label": "Pattern tile",
+  "note": "300 \u00d7 400 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-pattern-tile-white.pdf",
+  "img": [
+   "assets/print/pattern-tile-white.jpg"
+  ]
+ },
+ {
+  "name": "pattern-tile",
+  "cw": "black",
+  "label": "Pattern tile",
+  "note": "300 \u00d7 400 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-pattern-tile-black.pdf",
+  "img": [
+   "assets/print/pattern-tile-black.jpg"
+  ]
+ },
+ {
+  "name": "pattern-tile",
+  "cw": "cream",
+  "label": "Pattern tile",
+  "note": "300 \u00d7 400 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-pattern-tile-cream.pdf",
+  "img": [
+   "assets/print/pattern-tile-cream.jpg"
+  ]
+ },
+ {
+  "name": "pattern-tile",
+  "cw": "olive",
+  "label": "Pattern tile",
+  "note": "300 \u00d7 400 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-pattern-tile-olive.pdf",
+  "img": [
+   "assets/print/pattern-tile-olive.jpg"
+  ]
+ },
+ {
+  "name": "pattern-tile",
+  "cw": "wine",
+  "label": "Pattern tile",
+  "note": "300 \u00d7 400 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-pattern-tile-wine.pdf",
+  "img": [
+   "assets/print/pattern-tile-wine.jpg"
+  ]
+ },
+ {
+  "name": "pattern-tile",
+  "cw": "burgundy",
+  "label": "Pattern tile",
+  "note": "300 \u00d7 400 mm",
+  "pw": 52,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-pattern-tile-burgundy.pdf",
+  "img": [
+   "assets/print/pattern-tile-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "card-front",
+  "cw": "white",
+  "label": "Business card, front",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-front-white.pdf",
+  "img": [
+   "assets/print/card-front-white.jpg"
+  ]
+ },
+ {
+  "name": "card-front",
+  "cw": "black",
+  "label": "Business card, front",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-front-black.pdf",
+  "img": [
+   "assets/print/card-front-black.jpg"
+  ]
+ },
+ {
+  "name": "card-front",
+  "cw": "cream",
+  "label": "Business card, front",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-front-cream.pdf",
+  "img": [
+   "assets/print/card-front-cream.jpg"
+  ]
+ },
+ {
+  "name": "card-front",
+  "cw": "olive",
+  "label": "Business card, front",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-front-olive.pdf",
+  "img": [
+   "assets/print/card-front-olive.jpg"
+  ]
+ },
+ {
+  "name": "card-front",
+  "cw": "wine",
+  "label": "Business card, front",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-front-wine.pdf",
+  "img": [
+   "assets/print/card-front-wine.jpg"
+  ]
+ },
+ {
+  "name": "card-front",
+  "cw": "burgundy",
+  "label": "Business card, front",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-front-burgundy.pdf",
+  "img": [
+   "assets/print/card-front-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "card-back",
+  "cw": "white",
+  "label": "Business card, back",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-back-white.pdf",
+  "img": [
+   "assets/print/card-back-white.jpg"
+  ]
+ },
+ {
+  "name": "card-back",
+  "cw": "black",
+  "label": "Business card, back",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-back-black.pdf",
+  "img": [
+   "assets/print/card-back-black.jpg"
+  ]
+ },
+ {
+  "name": "card-back",
+  "cw": "cream",
+  "label": "Business card, back",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-back-cream.pdf",
+  "img": [
+   "assets/print/card-back-cream.jpg"
+  ]
+ },
+ {
+  "name": "card-back",
+  "cw": "olive",
+  "label": "Business card, back",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-back-olive.pdf",
+  "img": [
+   "assets/print/card-back-olive.jpg"
+  ]
+ },
+ {
+  "name": "card-back",
+  "cw": "wine",
+  "label": "Business card, back",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-back-wine.pdf",
+  "img": [
+   "assets/print/card-back-wine.jpg"
+  ]
+ },
+ {
+  "name": "card-back",
+  "cw": "burgundy",
+  "label": "Business card, back",
+  "note": "85 \u00d7 55 mm",
+  "pw": 64,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-card-back-burgundy.pdf",
+  "img": [
+   "assets/print/card-back-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-card",
+  "cw": "white",
+  "label": "Thank-you card, front",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-card-white.pdf",
+  "img": [
+   "assets/print/thank-you-card-white.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-card",
+  "cw": "black",
+  "label": "Thank-you card, front",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-card-black.pdf",
+  "img": [
+   "assets/print/thank-you-card-black.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-card",
+  "cw": "cream",
+  "label": "Thank-you card, front",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-card-cream.pdf",
+  "img": [
+   "assets/print/thank-you-card-cream.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-card",
+  "cw": "olive",
+  "label": "Thank-you card, front",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-card-olive.pdf",
+  "img": [
+   "assets/print/thank-you-card-olive.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-card",
+  "cw": "wine",
+  "label": "Thank-you card, front",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-card-wine.pdf",
+  "img": [
+   "assets/print/thank-you-card-wine.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-card",
+  "cw": "burgundy",
+  "label": "Thank-you card, front",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-card-burgundy.pdf",
+  "img": [
+   "assets/print/thank-you-card-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-back",
+  "cw": "white",
+  "label": "Thank-you card, back",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-back-white.pdf",
+  "img": [
+   "assets/print/thank-you-back-white.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-back",
+  "cw": "black",
+  "label": "Thank-you card, back",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-back-black.pdf",
+  "img": [
+   "assets/print/thank-you-back-black.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-back",
+  "cw": "cream",
+  "label": "Thank-you card, back",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-back-cream.pdf",
+  "img": [
+   "assets/print/thank-you-back-cream.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-back",
+  "cw": "olive",
+  "label": "Thank-you card, back",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-back-olive.pdf",
+  "img": [
+   "assets/print/thank-you-back-olive.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-back",
+  "cw": "wine",
+  "label": "Thank-you card, back",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-back-wine.pdf",
+  "img": [
+   "assets/print/thank-you-back-wine.jpg"
+  ]
+ },
+ {
+  "name": "thank-you-back",
+  "cw": "burgundy",
+  "label": "Thank-you card, back",
+  "note": "148 \u00d7 105 mm",
+  "pw": 70,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-thank-you-back-burgundy.pdf",
+  "img": [
+   "assets/print/thank-you-back-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "sticker",
+  "cw": "white",
+  "label": "Seal sticker",
+  "note": "40 mm round",
+  "pw": 38,
+  "round": true,
+  "pdf": "downloads/print-ready/Lunare-sticker-white.pdf",
+  "img": [
+   "assets/print/sticker-white.jpg"
+  ]
+ },
+ {
+  "name": "sticker",
+  "cw": "black",
+  "label": "Seal sticker",
+  "note": "40 mm round",
+  "pw": 38,
+  "round": true,
+  "pdf": "downloads/print-ready/Lunare-sticker-black.pdf",
+  "img": [
+   "assets/print/sticker-black.jpg"
+  ]
+ },
+ {
+  "name": "sticker",
+  "cw": "cream",
+  "label": "Seal sticker",
+  "note": "40 mm round",
+  "pw": 38,
+  "round": true,
+  "pdf": "downloads/print-ready/Lunare-sticker-cream.pdf",
+  "img": [
+   "assets/print/sticker-cream.jpg"
+  ]
+ },
+ {
+  "name": "sticker",
+  "cw": "olive",
+  "label": "Seal sticker",
+  "note": "40 mm round",
+  "pw": 38,
+  "round": true,
+  "pdf": "downloads/print-ready/Lunare-sticker-olive.pdf",
+  "img": [
+   "assets/print/sticker-olive.jpg"
+  ]
+ },
+ {
+  "name": "sticker",
+  "cw": "wine",
+  "label": "Seal sticker",
+  "note": "40 mm round",
+  "pw": 38,
+  "round": true,
+  "pdf": "downloads/print-ready/Lunare-sticker-wine.pdf",
+  "img": [
+   "assets/print/sticker-wine.jpg"
+  ]
+ },
+ {
+  "name": "sticker",
+  "cw": "burgundy",
+  "label": "Seal sticker",
+  "note": "40 mm round",
+  "pw": 38,
+  "round": true,
+  "pdf": "downloads/print-ready/Lunare-sticker-burgundy.pdf",
+  "img": [
+   "assets/print/sticker-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "woven-label",
+  "cw": "white",
+  "label": "Woven neck label",
+  "note": "60 \u00d7 20 mm",
+  "pw": 68,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-woven-label-white.pdf",
+  "img": [
+   "assets/print/woven-label-white.jpg"
+  ]
+ },
+ {
+  "name": "woven-label",
+  "cw": "black",
+  "label": "Woven neck label",
+  "note": "60 \u00d7 20 mm",
+  "pw": 68,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-woven-label-black.pdf",
+  "img": [
+   "assets/print/woven-label-black.jpg"
+  ]
+ },
+ {
+  "name": "woven-label",
+  "cw": "cream",
+  "label": "Woven neck label",
+  "note": "60 \u00d7 20 mm",
+  "pw": 68,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-woven-label-cream.pdf",
+  "img": [
+   "assets/print/woven-label-cream.jpg"
+  ]
+ },
+ {
+  "name": "woven-label",
+  "cw": "olive",
+  "label": "Woven neck label",
+  "note": "60 \u00d7 20 mm",
+  "pw": 68,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-woven-label-olive.pdf",
+  "img": [
+   "assets/print/woven-label-olive.jpg"
+  ]
+ },
+ {
+  "name": "woven-label",
+  "cw": "wine",
+  "label": "Woven neck label",
+  "note": "60 \u00d7 20 mm",
+  "pw": 68,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-woven-label-wine.pdf",
+  "img": [
+   "assets/print/woven-label-wine.jpg"
+  ]
+ },
+ {
+  "name": "woven-label",
+  "cw": "burgundy",
+  "label": "Woven neck label",
+  "note": "60 \u00d7 20 mm",
+  "pw": 68,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-woven-label-burgundy.pdf",
+  "img": [
+   "assets/print/woven-label-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "care-label",
+  "cw": "white",
+  "label": "Care label",
+  "note": "60 \u00d7 45 mm",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-care-label-white.pdf",
+  "img": [
+   "assets/print/care-label-white.jpg"
+  ]
+ },
+ {
+  "name": "care-label",
+  "cw": "black",
+  "label": "Care label",
+  "note": "60 \u00d7 45 mm",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-care-label-black.pdf",
+  "img": [
+   "assets/print/care-label-black.jpg"
+  ]
+ },
+ {
+  "name": "care-label",
+  "cw": "cream",
+  "label": "Care label",
+  "note": "60 \u00d7 45 mm",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-care-label-cream.pdf",
+  "img": [
+   "assets/print/care-label-cream.jpg"
+  ]
+ },
+ {
+  "name": "care-label",
+  "cw": "olive",
+  "label": "Care label",
+  "note": "60 \u00d7 45 mm",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-care-label-olive.pdf",
+  "img": [
+   "assets/print/care-label-olive.jpg"
+  ]
+ },
+ {
+  "name": "care-label",
+  "cw": "wine",
+  "label": "Care label",
+  "note": "60 \u00d7 45 mm",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-care-label-wine.pdf",
+  "img": [
+   "assets/print/care-label-wine.jpg"
+  ]
+ },
+ {
+  "name": "care-label",
+  "cw": "burgundy",
+  "label": "Care label",
+  "note": "60 \u00d7 45 mm",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-care-label-burgundy.pdf",
+  "img": [
+   "assets/print/care-label-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "size-labels",
+  "cw": "white",
+  "label": "Size labels, UK 6 to UK 16",
+  "note": "60 \u00d7 12 mm \u00b7 six pages",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-size-labels-white.pdf",
+  "img": [
+   "assets/print/size-label-uk6-white.jpg",
+   "assets/print/size-label-uk8-white.jpg",
+   "assets/print/size-label-uk10-white.jpg",
+   "assets/print/size-label-uk12-white.jpg",
+   "assets/print/size-label-uk14-white.jpg",
+   "assets/print/size-label-uk16-white.jpg"
+  ]
+ },
+ {
+  "name": "size-labels",
+  "cw": "black",
+  "label": "Size labels, UK 6 to UK 16",
+  "note": "60 \u00d7 12 mm \u00b7 six pages",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-size-labels-black.pdf",
+  "img": [
+   "assets/print/size-label-uk6-black.jpg",
+   "assets/print/size-label-uk8-black.jpg",
+   "assets/print/size-label-uk10-black.jpg",
+   "assets/print/size-label-uk12-black.jpg",
+   "assets/print/size-label-uk14-black.jpg",
+   "assets/print/size-label-uk16-black.jpg"
+  ]
+ },
+ {
+  "name": "size-labels",
+  "cw": "cream",
+  "label": "Size labels, UK 6 to UK 16",
+  "note": "60 \u00d7 12 mm \u00b7 six pages",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-size-labels-cream.pdf",
+  "img": [
+   "assets/print/size-label-uk6-cream.jpg",
+   "assets/print/size-label-uk8-cream.jpg",
+   "assets/print/size-label-uk10-cream.jpg",
+   "assets/print/size-label-uk12-cream.jpg",
+   "assets/print/size-label-uk14-cream.jpg",
+   "assets/print/size-label-uk16-cream.jpg"
+  ]
+ },
+ {
+  "name": "size-labels",
+  "cw": "olive",
+  "label": "Size labels, UK 6 to UK 16",
+  "note": "60 \u00d7 12 mm \u00b7 six pages",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-size-labels-olive.pdf",
+  "img": [
+   "assets/print/size-label-uk6-olive.jpg",
+   "assets/print/size-label-uk8-olive.jpg",
+   "assets/print/size-label-uk10-olive.jpg",
+   "assets/print/size-label-uk12-olive.jpg",
+   "assets/print/size-label-uk14-olive.jpg",
+   "assets/print/size-label-uk16-olive.jpg"
+  ]
+ },
+ {
+  "name": "size-labels",
+  "cw": "wine",
+  "label": "Size labels, UK 6 to UK 16",
+  "note": "60 \u00d7 12 mm \u00b7 six pages",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-size-labels-wine.pdf",
+  "img": [
+   "assets/print/size-label-uk6-wine.jpg",
+   "assets/print/size-label-uk8-wine.jpg",
+   "assets/print/size-label-uk10-wine.jpg",
+   "assets/print/size-label-uk12-wine.jpg",
+   "assets/print/size-label-uk14-wine.jpg",
+   "assets/print/size-label-uk16-wine.jpg"
+  ]
+ },
+ {
+  "name": "size-labels",
+  "cw": "burgundy",
+  "label": "Size labels, UK 6 to UK 16",
+  "note": "60 \u00d7 12 mm \u00b7 six pages",
+  "pw": 62,
+  "round": false,
+  "pdf": "downloads/print-ready/Lunare-size-labels-burgundy.pdf",
+  "img": [
+   "assets/print/size-label-uk6-burgundy.jpg",
+   "assets/print/size-label-uk8-burgundy.jpg",
+   "assets/print/size-label-uk10-burgundy.jpg",
+   "assets/print/size-label-uk12-burgundy.jpg",
+   "assets/print/size-label-uk14-burgundy.jpg",
+   "assets/print/size-label-uk16-burgundy.jpg"
+  ]
+ },
+ {
+  "name": "size-labels-folded",
+  "cw": "white",
+  "label": "Folded size labels, UK 6 to UK 16",
+  "note": "20 \u00d7 60 mm face, 8 mm fold \u00b7 six pages",
+  "pw": 78,
+  "round": false,
+  "row": true,
+  "pdf": "downloads/print-ready/Lunare-size-labels-folded-white.pdf",
+  "img": [
+   "assets/print/size-label-folded-uk6-white.jpg",
+   "assets/print/size-label-folded-uk8-white.jpg",
+   "assets/print/size-label-folded-uk10-white.jpg",
+   "assets/print/size-label-folded-uk12-white.jpg",
+   "assets/print/size-label-folded-uk14-white.jpg",
+   "assets/print/size-label-folded-uk16-white.jpg"
+  ]
+ },
+ {
+  "name": "size-labels-folded",
+  "cw": "black",
+  "label": "Folded size labels, UK 6 to UK 16",
+  "note": "20 \u00d7 60 mm face, 8 mm fold \u00b7 six pages",
+  "pw": 78,
+  "round": false,
+  "row": true,
+  "pdf": "downloads/print-ready/Lunare-size-labels-folded-black.pdf",
+  "img": [
+   "assets/print/size-label-folded-uk6-black.jpg",
+   "assets/print/size-label-folded-uk8-black.jpg",
+   "assets/print/size-label-folded-uk10-black.jpg",
+   "assets/print/size-label-folded-uk12-black.jpg",
+   "assets/print/size-label-folded-uk14-black.jpg",
+   "assets/print/size-label-folded-uk16-black.jpg"
+  ]
+ },
+ {
+  "name": "size-labels-folded",
+  "cw": "cream",
+  "label": "Folded size labels, UK 6 to UK 16",
+  "note": "20 \u00d7 60 mm face, 8 mm fold \u00b7 six pages",
+  "pw": 78,
+  "round": false,
+  "row": true,
+  "pdf": "downloads/print-ready/Lunare-size-labels-folded-cream.pdf",
+  "img": [
+   "assets/print/size-label-folded-uk6-cream.jpg",
+   "assets/print/size-label-folded-uk8-cream.jpg",
+   "assets/print/size-label-folded-uk10-cream.jpg",
+   "assets/print/size-label-folded-uk12-cream.jpg",
+   "assets/print/size-label-folded-uk14-cream.jpg",
+   "assets/print/size-label-folded-uk16-cream.jpg"
+  ]
+ },
+ {
+  "name": "size-labels-folded",
+  "cw": "olive",
+  "label": "Folded size labels, UK 6 to UK 16",
+  "note": "20 \u00d7 60 mm face, 8 mm fold \u00b7 six pages",
+  "pw": 78,
+  "round": false,
+  "row": true,
+  "pdf": "downloads/print-ready/Lunare-size-labels-folded-olive.pdf",
+  "img": [
+   "assets/print/size-label-folded-uk6-olive.jpg",
+   "assets/print/size-label-folded-uk8-olive.jpg",
+   "assets/print/size-label-folded-uk10-olive.jpg",
+   "assets/print/size-label-folded-uk12-olive.jpg",
+   "assets/print/size-label-folded-uk14-olive.jpg",
+   "assets/print/size-label-folded-uk16-olive.jpg"
+  ]
+ },
+ {
+  "name": "size-labels-folded",
+  "cw": "wine",
+  "label": "Folded size labels, UK 6 to UK 16",
+  "note": "20 \u00d7 60 mm face, 8 mm fold \u00b7 six pages",
+  "pw": 78,
+  "round": false,
+  "row": true,
+  "pdf": "downloads/print-ready/Lunare-size-labels-folded-wine.pdf",
+  "img": [
+   "assets/print/size-label-folded-uk6-wine.jpg",
+   "assets/print/size-label-folded-uk8-wine.jpg",
+   "assets/print/size-label-folded-uk10-wine.jpg",
+   "assets/print/size-label-folded-uk12-wine.jpg",
+   "assets/print/size-label-folded-uk14-wine.jpg",
+   "assets/print/size-label-folded-uk16-wine.jpg"
+  ]
+ },
+ {
+  "name": "size-labels-folded",
+  "cw": "burgundy",
+  "label": "Folded size labels, UK 6 to UK 16",
+  "note": "20 \u00d7 60 mm face, 8 mm fold \u00b7 six pages",
+  "pw": 78,
+  "round": false,
+  "row": true,
+  "pdf": "downloads/print-ready/Lunare-size-labels-folded-burgundy.pdf",
+  "img": [
+   "assets/print/size-label-folded-uk6-burgundy.jpg",
+   "assets/print/size-label-folded-uk8-burgundy.jpg",
+   "assets/print/size-label-folded-uk10-burgundy.jpg",
+   "assets/print/size-label-folded-uk12-burgundy.jpg",
+   "assets/print/size-label-folded-uk14-burgundy.jpg",
+   "assets/print/size-label-folded-uk16-burgundy.jpg"
+  ]
+ }
+]
