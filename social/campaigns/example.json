@@ -1,0 +1,21 @@
+{
+  "about": "Example campaign: one post in each layout. Copy it, rename it, and change the copy and photos.",
+  "posts": [
+    {"file": "new-in", "layout": "photo-full", "photo": "blouse.jpg", "eyebrow": "New in",
+     "lines": ["The magnolia blouse"], "detail": "Silk satin, in ivory"},
+    {"file": "product", "layout": "photo-card", "pair": "cream", "photo": "still.jpg", "eyebrow": "The magnolia blouse",
+     "lines": ["Silk satin, a soft collar", "and a covered placket."], "detail": "UK 6 to UK 16  ·  Ivory and black"},
+    {"file": "care", "layout": "care"},
+    {"file": "size-guide", "layout": "size-guide"},
+    {"file": "made-in-sri-lanka", "layout": "statement", "pair": "olive", "eyebrow": "Made in Sri Lanka",
+     "lines": ["Cut and", "finished", "in Sri Lanka."]},
+    {"file": "label", "layout": "photo-caption", "photo": "size-folded-hand.png",
+     "lines": ["One label, three sizes."], "detail": "UK, EU and letter, on every piece"},
+    {"file": "style-notes-cover", "layout": "statement", "pair": "black", "eyebrow": "Style notes",
+     "lines": ["Three ways", "to wear the", "magnolia", "blouse"], "swipe": true},
+    {"file": "fabric", "layout": "list", "pair": "wine", "eyebrow": "The cloth", "title": "Silk satin",
+     "rows": ["Woven for a soft, low sheen", "Cool against the skin", "Falls without clinging", "Cut and finished in Sri Lanka"]},
+    {"file": "story-new-in", "layout": "story", "photo": "rail.jpg", "focus": "west", "eyebrow": "New in",
+     "lines": ["Back in", "ivory, black", "and olive."], "link_sticker": true}
+  ]
+}

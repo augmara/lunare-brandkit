@@ -9,3 +9,9 @@ brandkit/kit-src/out/ffraw/
 
 # Past client concept decks: Illustrator files exceed GitHub's 100 MB limit; kept on the drive
 brandkit/client-concepts/
+
+# Scratch from the post renderer
+social/out/*/.tmp/
+
+# Python packages for the post renderer (social/setup.sh)
+.venv/
